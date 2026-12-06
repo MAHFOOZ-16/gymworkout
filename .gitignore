@@ -1,0 +1,12 @@
+.next
+.next-dev
+.next-verify
+node_modules
+.env
+.env*.local
+out
+dist
+coverage
+*.tsbuildinfo
+.vercel
+.DS_Store
